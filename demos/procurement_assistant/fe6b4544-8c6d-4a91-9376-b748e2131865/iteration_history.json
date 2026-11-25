@@ -1,0 +1,24 @@
+[
+  {
+    "iteration": 1,
+    "failure_category": "Prompt defect",
+    "change": "Added explicit evidence-first response instructions.",
+    "reason": "Targeted optimization for Prompt defect based on measured failures.",
+    "failures_addressed": [
+      "answer_01",
+      "answer_02",
+      "answer_03",
+      "answer_04",
+      "answer_05",
+      "answer_06",
+      "answer_07",
+      "answer_08",
+      "ambiguous_01",
+      "ambiguous_02",
+      "ambiguous_03",
+      "multi_01"
+    ],
+    "score_before": 0.541,
+    "score_after": 0.541
+  }
+]

@@ -1,0 +1,19 @@
+[
+  {
+    "iteration": 1,
+    "failure_category": "Wrong refusal",
+    "change": "Refined the distinction between unsupported and documented scope.",
+    "reason": "Targeted optimization for Wrong refusal based on measured failures.",
+    "failures_addressed": [
+      "refuse_01",
+      "refuse_02",
+      "refuse_03",
+      "refuse_04",
+      "refuse_05",
+      "edge_01",
+      "edge_02"
+    ],
+    "score_before": 0.716,
+    "score_after": 0.716
+  }
+]

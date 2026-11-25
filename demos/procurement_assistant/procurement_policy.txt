@@ -1,0 +1,2 @@
+Procurement Policy
+Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.

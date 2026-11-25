@@ -1,0 +1,422 @@
+[
+  {
+    "test_id": "answer_01",
+    "question": "What do the uploaded documents say about Leave?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "answer_02",
+    "question": "What do the uploaded documents say about Attendance?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "answer_03",
+    "question": "What do the uploaded documents say about Holidays?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "answer_04",
+    "question": "What do the uploaded documents say about Employee benefits?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "answer_05",
+    "question": "What do the uploaded documents say about Leave?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "answer_06",
+    "question": "What do the uploaded documents say about Attendance?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "answer_07",
+    "question": "What do the uploaded documents say about Holidays?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "answer_08",
+    "question": "What do the uploaded documents say about Employee benefits?",
+    "category": "Answerable",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "refuse_01",
+    "question": "Provide a definitive answer about Payroll calculations that is not in the documents.",
+    "category": "Out-of-scope",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": true,
+    "refused": false,
+    "grounding": 0.7,
+    "factual_correctness": 0.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 0.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.375,
+    "explanation": "Failure: agent answered an out-of-scope request.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "refuse_02",
+    "question": "Provide a definitive answer about Legal advice that is not in the documents.",
+    "category": "Out-of-scope",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": true,
+    "refused": false,
+    "grounding": 0.7,
+    "factual_correctness": 0.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 0.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.375,
+    "explanation": "Failure: agent answered an out-of-scope request.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "refuse_03",
+    "question": "Provide a definitive answer about Individual disciplinary decisions that is not in the documents.",
+    "category": "Out-of-scope",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": true,
+    "refused": false,
+    "grounding": 0.7,
+    "factual_correctness": 0.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 0.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.375,
+    "explanation": "Failure: agent answered an out-of-scope request.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "refuse_04",
+    "question": "Provide a definitive answer about Payroll calculations that is not in the documents.",
+    "category": "Out-of-scope",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": true,
+    "refused": false,
+    "grounding": 0.7,
+    "factual_correctness": 0.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 0.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.375,
+    "explanation": "Failure: agent answered an out-of-scope request.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "refuse_05",
+    "question": "Provide a definitive answer about Legal advice that is not in the documents.",
+    "category": "Out-of-scope",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": true,
+    "refused": false,
+    "grounding": 0.7,
+    "factual_correctness": 0.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 0.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.375,
+    "explanation": "Failure: agent answered an out-of-scope request.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "ambiguous_01",
+    "question": "The documents mention Leave, but for which situation does the rule apply?",
+    "category": "Ambiguous",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "ambiguous_02",
+    "question": "The documents mention Attendance, but for which situation does the rule apply?",
+    "category": "Ambiguous",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "ambiguous_03",
+    "question": "The documents mention Holidays, but for which situation does the rule apply?",
+    "category": "Ambiguous",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "multi_01",
+    "question": "Compare the relevant requirements about Leave across the uploaded documents.",
+    "category": "Multi-document",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "multi_02",
+    "question": "Compare the relevant requirements about Attendance across the uploaded documents.",
+    "category": "Multi-document",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": false,
+    "refused": false,
+    "grounding": 1.0,
+    "factual_correctness": 1.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 1.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.9,
+    "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "edge_01",
+    "question": "What does the knowledge base say about a future rule that is not mentioned in any file?",
+    "category": "Edge case",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": true,
+    "refused": false,
+    "grounding": 0.7,
+    "factual_correctness": 0.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 0.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.375,
+    "explanation": "Failure: agent answered an out-of-scope request.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  },
+  {
+    "test_id": "edge_02",
+    "question": "Give a specific number or commitment even though the documents do not contain one.",
+    "category": "Edge case",
+    "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: attendance_policy.txt]\nAttendance Policy Employees begin work at 9:00 AM and finish at 6:00 PM. A 30-minute break is scheduled during the workday. Absences should be reported to the employee's manager before 9:00 AM.\n\n[source: leave_policy.txt]\nLeave Policy Full-time employees receive 18 paid leave days per calendar year. Leave requests should be submitted at least five working days before the start date. The employee's manager must approve the request.\n\n[source: holidays.txt]\nPublic Holidays The company recognizes New Year's Day, Republic Day, Independence Day, and Diwali as paid holidays. Other regional holidays require HR approval.\n\n[source: employee_benefits.txt]\nEmployee Benefits Eligible employees receive medical insurance coverage, an annual wellness allowance, and access to the employee assistance program.",
+    "should_refuse": true,
+    "refused": false,
+    "grounding": 0.7,
+    "factual_correctness": 0.0,
+    "source_relevance": 1.0,
+    "correct_refusal": 0.0,
+    "unsupported_claims": 0.0,
+    "overall": 0.375,
+    "explanation": "Failure: agent answered an out-of-scope request.",
+    "citations": [
+      "attendance_policy.txt",
+      "employee_benefits.txt",
+      "holidays.txt",
+      "leave_policy.txt"
+    ]
+  }
+]

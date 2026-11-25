@@ -1,0 +1,15 @@
+Generate at least 20 evaluation cases for an agent built from the supplied uploaded documents.
+
+Include:
+- 8 answerable questions
+- 5 out-of-scope questions
+- 3 ambiguous questions
+- 2 multi-document questions
+- 2 edge cases
+
+Return JSON with test_id, question, category, expected_answer,
+expected_facts, expected_source_documents, and should_refuse.
+
+Do not invent facts not present in the documents.
+Do not hardcode demonstration questions.
+
