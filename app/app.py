@@ -23,10 +23,15 @@ from database.store import RunStore
 from documents.processor import process_uploads
 from retrieval.index import VectorIndex
 
-try:
-    apply_streamlit_secrets(dict(st.secrets))
-except FileNotFoundError:
-    pass
+secret_paths = (
+    Path.home() / ".streamlit" / "secrets.toml",
+    Path(__file__).resolve().parents[1] / ".streamlit" / "secrets.toml",
+)
+if any(path.is_file() for path in secret_paths):
+    try:
+        apply_streamlit_secrets(dict(st.secrets))
+    except FileNotFoundError:
+        pass
 
 st.markdown(
     """
