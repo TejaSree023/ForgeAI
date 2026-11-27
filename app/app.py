@@ -5,6 +5,12 @@ from pathlib import Path
 import pandas as pd
 import streamlit as st
 
+st.set_page_config(
+    page_title="ForgeAI",
+    page_icon="F",
+    layout="wide",
+)
+
 project_root = str(Path(__file__).resolve().parents[1])
 if project_root not in sys.path:
     sys.path.insert(0, project_root)
@@ -21,12 +27,6 @@ try:
     apply_streamlit_secrets(dict(st.secrets))
 except FileNotFoundError:
     pass
-
-st.set_page_config(
-    page_title="ForgeAI",
-    page_icon="F",
-    layout="wide",
-)
 
 st.markdown(
     """
