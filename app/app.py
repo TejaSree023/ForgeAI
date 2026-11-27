@@ -1,7 +1,13 @@
 import json
+import sys
+from pathlib import Path
 
 import pandas as pd
 import streamlit as st
+
+project_root = str(Path(__file__).resolve().parents[1])
+if project_root not in sys.path:
+    sys.path.insert(0, project_root)
 
 from agents.chat import GenericChatRunner
 from core.pipeline import ForgeAIPipeline
