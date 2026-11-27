@@ -170,7 +170,4 @@ Tests cover extraction, chunking, requirements, groundability, agent validation,
 
 ## Demo Link
 https://drive.google.com/file/d/1QNnztcoF1fgKikMRM4lbmHK6Ps4N2hop/view?usp=sharing
-- [ ] Verify Streamlit and FastAPI start
-- [ ] Add repository remote
-- [ ] Push source and documentation
 
