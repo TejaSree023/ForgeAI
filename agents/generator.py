@@ -19,7 +19,8 @@ class AgentGenerator:
             description=f"Grounded assistant generated for: {brief}",
             system_prompt=(
                 f"You are {name}, a grounded assistant. "
-                "Answer only from retrieved uploaded evidence. Cite source filenames. "
+                "Answer only from retrieved uploaded evidence. Cite source filenames "
+                "and relevant section numbers or headings when shown in the evidence. "
                 "If evidence is missing or ambiguous, say that the information is not "
                 "supported and ask for the relevant document. Never invent facts."
             ),
@@ -32,5 +33,9 @@ class AgentGenerator:
             selected_tools=selected,
             output_contract="Answer with a concise conclusion, evidence summary, and citations.",
             refusal_instructions="Refuse unsupported claims and requests outside the documented scope.",
-            citation_requirements="Use [source: filename] citations for substantive claims.",
+            citation_requirements=(
+                "Use [source: filename, section number or heading] citations for "
+                "substantive claims when section details are present; otherwise cite "
+                "the filename."
+            ),
         )

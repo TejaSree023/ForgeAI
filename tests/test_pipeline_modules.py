@@ -102,6 +102,7 @@ def test_agent_validation_and_tool_selection():
     )
     assert isinstance(agent, AgentDefinition)
     assert "csv_lookup" in agent.selected_tools
+    assert "section numbers or headings" in agent.system_prompt
 
 
 def test_evaluation_generation_at_least_twenty():
