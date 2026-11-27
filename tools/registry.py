@@ -2,6 +2,7 @@ from __future__ import annotations
 
 import csv
 import io
+import re
 from datetime import date
 from typing import Any, Callable
 
@@ -142,14 +143,15 @@ class ToolRegistry:
 
     def select(self, brief: str) -> list[str]:
         text = brief.lower()
+        words = set(re.findall(r"[a-z0-9]+", text))
         selected: list[str] = []
-        if any(word in text for word in ("inventory", "csv", "part", "spare", "procurement")):
+        if words.intersection({"inventory", "csv", "part", "parts", "spare", "spares", "procurement"}):
             selected.append("csv_lookup")
-        if any(word in text for word in ("calculate", "quantity", "total", "cost")):
+        if words.intersection({"calculate", "calculation", "calculator", "quantity", "quantities", "total", "cost"}):
             selected.append("calculator")
-        if "date" in text:
+        if words.intersection({"date", "today", "calendar"}):
             selected.append("current_date")
-        if "weather" in text:
+        if "weather" in words:
             selected.append("public_weather")
         return selected
 

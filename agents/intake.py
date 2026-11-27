@@ -1,3 +1,5 @@
+import re
+
 from core.llm import LLMClient
 from core.models import Requirements
 
@@ -48,7 +50,32 @@ class IntakeInterviewer:
         )
         try:
             result = self.llm.generate_json(prompt, f"Brief:\n{brief}\n\nDocuments:\n{document_summary}")
-            return Requirements.model_validate(result)
+            requirements = Requirements.model_validate(result)
+            lower = brief.lower()
+            if "hr" in lower or "leave" in lower or "employee" in lower:
+                if requirements.project_name.lower() in {
+                    "forgeai generated assistant",
+                    "assistant",
+                    "generated assistant",
+                }:
+                    organization = re.search(
+                        r"\bfor\s+([A-Z][A-Za-z0-9&.-]+)",
+                        brief,
+                        flags=re.IGNORECASE,
+                    )
+                    organization_name = organization.group(1) if organization else ""
+                    requirements.project_name = (
+                        f"{organization_name} HR Policy Assistant"
+                        if organization_name
+                        else "HR Policy Assistant"
+                    )
+                if requirements.target_audience.lower() in {
+                    "intended end users",
+                    "end users",
+                    "intended users",
+                }:
+                    requirements.target_audience = "Employees and managers"
+            return requirements
         except Exception:
             return Requirements(
                 project_name="ForgeAI Generated Assistant",

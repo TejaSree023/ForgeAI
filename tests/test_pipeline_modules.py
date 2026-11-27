@@ -56,6 +56,32 @@ def test_requirements_generation():
     assert requirements.problem_statement
 
 
+def test_generic_llm_requirements_get_useful_hr_identity():
+    class GenericLLM:
+        fallback_active = False
+
+        def generate_json(self, system_prompt, user_prompt):
+            return {
+                "project_name": "ForgeAI Generated Assistant",
+                "problem_statement": "HR policies",
+                "target_audience": "Intended end users",
+                "scope": ["Leave"],
+                "must_answer_topics": ["Leave"],
+                "must_refuse_topics": ["Unsupported topics"],
+                "tone": "professional",
+                "required_tools": [],
+                "unsupported_requirements": [],
+                "assumptions": [],
+            }
+
+    requirements = IntakeInterviewer(GenericLLM()).generate(
+        "Build an AI-powered HR Policy Assistant for ExampleWorks that helps employees and managers.",
+        [{"filename": "handbook.pdf", "text": "Annual leave policy."}],
+    )
+    assert requirements.project_name == "ExampleWorks HR Policy Assistant"
+    assert requirements.target_audience == "Employees and managers"
+
+
 def test_groundability_classification():
     result = GroundabilityGuard().classify(
         ["Leave policy", "Weather forecasts"],
