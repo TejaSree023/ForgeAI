@@ -10,11 +10,17 @@ if project_root not in sys.path:
     sys.path.insert(0, project_root)
 
 from agents.chat import GenericChatRunner
+from core.config import apply_streamlit_secrets
 from core.pipeline import ForgeAIPipeline
 from core.models import AgentDefinition
 from database.store import RunStore
 from documents.processor import process_uploads
 from retrieval.index import VectorIndex
+
+try:
+    apply_streamlit_secrets(dict(st.secrets))
+except FileNotFoundError:
+    pass
 
 st.set_page_config(
     page_title="ForgeAI",

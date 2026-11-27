@@ -1,7 +1,25 @@
+import os
 from functools import lru_cache
 from pathlib import Path
+from typing import Mapping, Any
 
 from pydantic_settings import BaseSettings, SettingsConfigDict
+
+
+def apply_streamlit_secrets(secrets: Mapping[str, Any]) -> None:
+    setting_names = (
+        "LLM_PROVIDER",
+        "LLM_API_KEY",
+        "LLM_MODEL",
+        "LLM_BASE_URL",
+        "WEATHER_API_KEY",
+        "FORGEAI_DB_PATH",
+        "FORGEAI_DATA_DIR",
+        "FORGEAI_EMBEDDING_MODEL",
+    )
+    for name in setting_names:
+        if name in secrets:
+            os.environ.setdefault(name, str(secrets[name]))
 
 
 class Settings(BaseSettings):

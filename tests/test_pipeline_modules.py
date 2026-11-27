@@ -1,12 +1,26 @@
+import os
+
 from agents.generator import AgentGenerator
 from agents.groundability import GroundabilityGuard
 from agents.intake import IntakeInterviewer
+from core.config import apply_streamlit_secrets
 from core.llm import LLMClient
 from core.models import AgentDefinition, CaseResult, EvaluationCase
 from evaluation.generator import EvaluationGenerator
 from evaluation.judge import AutomatedJudge
 from optimization.loop import CriticOptimizer
 from tools.registry import tool_registry
+
+
+def test_streamlit_secrets_populate_environment(monkeypatch):
+    monkeypatch.delenv("LLM_API_KEY", raising=False)
+    monkeypatch.delenv("LLM_MODEL", raising=False)
+    apply_streamlit_secrets({
+        "LLM_API_KEY": "test-key",
+        "LLM_MODEL": "test-model",
+    })
+    assert os.environ["LLM_API_KEY"] == "test-key"
+    assert os.environ["LLM_MODEL"] == "test-model"
 
 
 def test_pipeline_disables_extra_local_ollama_optimization_pass(monkeypatch, tmp_path):

@@ -91,6 +91,25 @@ cd ForgeAI
 py -3.11 -m streamlit run app/app.py
 ```
 
+### Deploy to Streamlit Community Cloud
+
+1. Create an app from `TejaSree023/ForgeAI`, branch `main`, entrypoint `app/app.py`.
+2. In **Advanced settings**, select Python 3.11.
+3. Add provider settings under **Secrets**, for example:
+
+   ```toml
+   LLM_API_KEY = "your-provider-key"
+   LLM_BASE_URL = "https://api.groq.com/openai/v1"
+   LLM_MODEL = "openai/gpt-oss-20b"
+   ```
+
+4. Deploy and review the app logs if the build fails.
+
+The app reads Streamlit Cloud secrets without committing credentials. Local Ollama
+at `localhost:11434` is not reachable from Community Cloud; configure a hosted
+OpenAI-compatible provider for the deployed app. Protect public deployments because
+visitors can consume the configured provider quota.
+
 Demonstrations:
 
 ```powershell
