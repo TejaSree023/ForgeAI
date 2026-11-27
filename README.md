@@ -168,12 +168,8 @@ Tests cover extraction, chunking, requirements, groundability, agent validation,
 - Demonstration fallback scores are intentionally honest and may be lower than hosted-LLM runs.
 - Human review is required before operational use.
 
-## GitHub Submission Checklist
-
-- [ ] Configure `.env` locally; never commit credentials
-- [ ] Review and commit demonstration artifacts
-- [ ] Run `pytest`
-- [ ] Run both demonstrations
+## Demo Link
+https://drive.google.com/file/d/1QNnztcoF1fgKikMRM4lbmHK6Ps4N2hop/view?usp=sharing
 - [ ] Verify Streamlit and FastAPI start
 - [ ] Add repository remote
 - [ ] Push source and documentation
