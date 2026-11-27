@@ -49,7 +49,7 @@ class GenericChatRunner:
         else:
             from core.exceptions import LLMUnavailableError
             try:
-                answer = self.llm.generate(system, user)
+                answer = self.llm.generate(system, user, max_tokens=160)
             except LLMUnavailableError as exc:
                 answer = f"LLM unavailable: {exc}. No unsupported claim was generated."
         return answer, retrieved

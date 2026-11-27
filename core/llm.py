@@ -22,7 +22,13 @@ class LLMClient:
     def fallback_active(self) -> bool:
         return not bool(self.api_key)
 
-    def generate(self, system_prompt: str, user_prompt: str, temperature: float = 0.2) -> str:
+    def generate(
+        self,
+        system_prompt: str,
+        user_prompt: str,
+        temperature: float = 0.2,
+        max_tokens: int = 256,
+    ) -> str:
         if not self.api_key:
             logger.warning("LLM API key missing: using disclosed deterministic fallback")
             raise LLMUnavailableError("Hosted LLM unavailable because no API key is configured")
@@ -35,7 +41,10 @@ class LLMClient:
                 {"role": "user", "content": user_prompt},
             ],
             "temperature": temperature,
+            "max_tokens": max_tokens,
         }
+        if self.base_url.startswith(("http://localhost:11434", "http://127.0.0.1:11434")):
+            payload["think"] = False
         try:
             response = httpx.post(
                 f"{self.base_url.rstrip('/')}/chat/completions",
@@ -49,7 +58,7 @@ class LLMClient:
             raise LLMUnavailableError("Hosted LLM request failed") from exc
 
     def generate_json(self, system_prompt: str, user_prompt: str) -> dict[str, Any]:
-        text = self.generate(system_prompt, user_prompt)
+        text = self.generate(system_prompt, user_prompt, max_tokens=800)
         try:
             parsed = json.loads(text)
         except json.JSONDecodeError:

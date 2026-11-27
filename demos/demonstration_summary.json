@@ -4,13 +4,13 @@
     "initial_score": 0.716,
     "final_score": 0.716,
     "test_case_count": 20,
-    "artifact_dir": "C:\\Users\\Lenovo\\.copilot\\chats\\85cf254c-c0ed-4e92-b474-c3a2c3786f1b\\ForgeAI\\demos\\hr_assistant\\b28d9b90-e0b7-4764-b817-7aaf852768bf"
+    "artifact_dir": "C:\\Users\\Lenovo\\.copilot\\chats\\85cf254c-c0ed-4e92-b474-c3a2c3786f1b\\ForgeAI\\demos\\hr_assistant\\61cd698c-714d-4339-9638-cdf23d685577"
   },
   "procurement_assistant": {
     "project_name": "Ship-Spares Procurement Assistant",
     "initial_score": 0.541,
     "final_score": 0.541,
     "test_case_count": 20,
-    "artifact_dir": "C:\\Users\\Lenovo\\.copilot\\chats\\85cf254c-c0ed-4e92-b474-c3a2c3786f1b\\ForgeAI\\demos\\procurement_assistant\\fe6b4544-8c6d-4a91-9376-b748e2131865"
+    "artifact_dir": "C:\\Users\\Lenovo\\.copilot\\chats\\85cf254c-c0ed-4e92-b474-c3a2c3786f1b\\ForgeAI\\demos\\procurement_assistant\\8aa1f5df-7123-47c2-ad14-977db44668cb"
   }
 }

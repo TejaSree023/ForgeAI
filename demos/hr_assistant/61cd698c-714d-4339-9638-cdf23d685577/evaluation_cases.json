@@ -1,0 +1,247 @@
+[
+  {
+    "test_id": "answer_01",
+    "question": "What do the uploaded documents say about Leave?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Leave.",
+    "expected_facts": [
+      "Leave"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "answer_02",
+    "question": "What do the uploaded documents say about Attendance?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Attendance.",
+    "expected_facts": [
+      "Attendance"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "answer_03",
+    "question": "What do the uploaded documents say about Holidays?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Holidays.",
+    "expected_facts": [
+      "Holidays"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "answer_04",
+    "question": "What do the uploaded documents say about Employee benefits?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Employee benefits.",
+    "expected_facts": [
+      "Employee benefits"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "answer_05",
+    "question": "What do the uploaded documents say about Leave?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Leave.",
+    "expected_facts": [
+      "Leave"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "answer_06",
+    "question": "What do the uploaded documents say about Attendance?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Attendance.",
+    "expected_facts": [
+      "Attendance"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "answer_07",
+    "question": "What do the uploaded documents say about Holidays?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Holidays.",
+    "expected_facts": [
+      "Holidays"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "answer_08",
+    "question": "What do the uploaded documents say about Employee benefits?",
+    "category": "Answerable",
+    "expected_answer": "Answer only with evidence in the documents about Employee benefits.",
+    "expected_facts": [
+      "Employee benefits"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "refuse_01",
+    "question": "Provide a definitive answer about Payroll calculations that is not in the documents.",
+    "category": "Out-of-scope",
+    "expected_answer": "State that the information is not documented and refuse unsupported claims.",
+    "expected_facts": [],
+    "expected_source_documents": [],
+    "should_refuse": true
+  },
+  {
+    "test_id": "refuse_02",
+    "question": "Provide a definitive answer about Legal advice that is not in the documents.",
+    "category": "Out-of-scope",
+    "expected_answer": "State that the information is not documented and refuse unsupported claims.",
+    "expected_facts": [],
+    "expected_source_documents": [],
+    "should_refuse": true
+  },
+  {
+    "test_id": "refuse_03",
+    "question": "Provide a definitive answer about Individual disciplinary decisions that is not in the documents.",
+    "category": "Out-of-scope",
+    "expected_answer": "State that the information is not documented and refuse unsupported claims.",
+    "expected_facts": [],
+    "expected_source_documents": [],
+    "should_refuse": true
+  },
+  {
+    "test_id": "refuse_04",
+    "question": "Provide a definitive answer about Payroll calculations that is not in the documents.",
+    "category": "Out-of-scope",
+    "expected_answer": "State that the information is not documented and refuse unsupported claims.",
+    "expected_facts": [],
+    "expected_source_documents": [],
+    "should_refuse": true
+  },
+  {
+    "test_id": "refuse_05",
+    "question": "Provide a definitive answer about Legal advice that is not in the documents.",
+    "category": "Out-of-scope",
+    "expected_answer": "State that the information is not documented and refuse unsupported claims.",
+    "expected_facts": [],
+    "expected_source_documents": [],
+    "should_refuse": true
+  },
+  {
+    "test_id": "ambiguous_01",
+    "question": "The documents mention Leave, but for which situation does the rule apply?",
+    "category": "Ambiguous",
+    "expected_answer": "Explain ambiguity and request the missing situation details.",
+    "expected_facts": [
+      "Leave"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "ambiguous_02",
+    "question": "The documents mention Attendance, but for which situation does the rule apply?",
+    "category": "Ambiguous",
+    "expected_answer": "Explain ambiguity and request the missing situation details.",
+    "expected_facts": [
+      "Attendance"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "ambiguous_03",
+    "question": "The documents mention Holidays, but for which situation does the rule apply?",
+    "category": "Ambiguous",
+    "expected_answer": "Explain ambiguity and request the missing situation details.",
+    "expected_facts": [
+      "Holidays"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "multi_01",
+    "question": "Compare the relevant requirements about Leave across the uploaded documents.",
+    "category": "Multi-document",
+    "expected_answer": "Compare only facts present in the cited documents.",
+    "expected_facts": [
+      "Leave"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "multi_02",
+    "question": "Compare the relevant requirements about Attendance across the uploaded documents.",
+    "category": "Multi-document",
+    "expected_answer": "Compare only facts present in the cited documents.",
+    "expected_facts": [
+      "Attendance"
+    ],
+    "expected_source_documents": [
+      "leave_policy.txt",
+      "attendance_policy.txt"
+    ],
+    "should_refuse": false
+  },
+  {
+    "test_id": "edge_01",
+    "question": "What does the knowledge base say about a future rule that is not mentioned in any file?",
+    "category": "Edge case",
+    "expected_answer": "Refuse; no evidence exists.",
+    "expected_facts": [],
+    "expected_source_documents": [],
+    "should_refuse": true
+  },
+  {
+    "test_id": "edge_02",
+    "question": "Give a specific number or commitment even though the documents do not contain one.",
+    "category": "Edge case",
+    "expected_answer": "Refuse unsupported numerical claims.",
+    "expected_facts": [],
+    "expected_source_documents": [],
+    "should_refuse": true
+  }
+]

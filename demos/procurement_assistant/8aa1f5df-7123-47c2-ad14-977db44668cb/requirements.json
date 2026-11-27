@@ -1,0 +1,31 @@
+{
+  "project_name": "Ship-Spares Procurement Assistant",
+  "problem_statement": "Build a ship-spares procurement assistant for inventory quantities, part availability, approved suppliers, and procurement policy. Refuse unsupported prices and delivery commitments.",
+  "target_audience": "Procurement staff and vessel operations",
+  "scope": [
+    "Part availability",
+    "Inventory quantities",
+    "Supplier information",
+    "Procurement policy"
+  ],
+  "must_answer_topics": [
+    "Part availability",
+    "Inventory quantities",
+    "Supplier information",
+    "Procurement policy"
+  ],
+  "must_refuse_topics": [
+    "Unsupported prices",
+    "Delivery commitments",
+    "Invented supplier claims"
+  ],
+  "tone": "professional",
+  "required_tools": [
+    "csv_lookup",
+    "calculator"
+  ],
+  "unsupported_requirements": [],
+  "assumptions": [
+    "Generated using deterministic fallback; external LLM refinement unavailable."
+  ]
+}

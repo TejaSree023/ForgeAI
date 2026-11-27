@@ -54,7 +54,7 @@ if page == "Home":
     st.subheader("Project overview")
     c1, c2, c3 = st.columns(3)
     c1.markdown('<div class="metric-card"><b>Pipeline</b><br>Intake → Generate → Evaluate → Optimize</div>', unsafe_allow_html=True)
-    c2.markdown('<div class="metric-card"><b>Guarantee</b><br>Maximum 3 optimization iterations</div>', unsafe_allow_html=True)
+    c2.markdown('<div class="metric-card"><b>Optimization</b><br>Up to 3 hosted iterations; local Ollama gives a fast initial report</div>', unsafe_allow_html=True)
     c3.markdown('<div class="metric-card"><b>Grounding</b><br>Refusal-first knowledge boundaries</div>', unsafe_allow_html=True)
     st.write("Recent runs")
     runs = RunStore().list_runs()
@@ -80,11 +80,24 @@ elif page == "Create Agent":
                 st.session_state.chat_documents = documents
             with st.spinner("2/5 Generating requirements"):
                 pipeline = ForgeAIPipeline()
-            with st.spinner("3/5 Generating configuration and evaluation"):
-                result = pipeline.run(brief, documents)
+            progress_label = st.empty()
+            progress_bar = st.progress(0)
+
+            def show_progress(pass_name: str, completed: int, total: int) -> None:
+                progress_label.info(
+                    f"{pass_name}: case {min(completed + 1, total)} of {total}"
+                )
+                progress_bar.progress(completed / total if total else 0)
+
+            try:
+                result = pipeline.run(brief, documents, show_progress)
+            except Exception as exc:
+                st.error(f"Agent generation failed: {exc}")
+                st.stop()
             st.session_state.latest_run = result
+            progress_label.success("Evaluation and optimization complete.")
+            progress_bar.progress(1.0)
             st.success(f"Completed run {result['run_id']}")
-            st.progress(1.0)
 
 elif page in {"Requirements", "Agent Configuration", "Evaluation", "Optimization", "Reports", "Chat Playground"}:
     result = st.session_state.latest_run

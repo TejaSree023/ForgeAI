@@ -1,0 +1,467 @@
+{
+  "agent_definition": {
+    "agent_name": "Ship-Spares Procurement Assistant",
+    "description": "Grounded assistant generated for: Build a ship-spares procurement assistant for inventory quantities, part availability, approved suppliers, and procurement policy. Refuse unsupported prices and delivery commitments.",
+    "system_prompt": "You are Ship-Spares Procurement Assistant, a grounded assistant. Answer only from retrieved uploaded evidence. Cite source filenames. If evidence is missing or ambiguous, say that the information is not supported and ask for the relevant document. Never invent facts. Structure every answer around evidence and explicit uncertainty.",
+    "target_audience": "Procurement staff and vessel operations",
+    "knowledge_base": {
+      "directory": "C:\\Users\\Lenovo\\.copilot\\chats\\85cf254c-c0ed-4e92-b474-c3a2c3786f1b\\ForgeAI\\demos\\procurement_assistant",
+      "retrieval": "lexical-index"
+    },
+    "chunk_size": 800,
+    "chunk_overlap": 100,
+    "retrieval_top_k": 5,
+    "similarity_threshold": 0.35,
+    "selected_tools": [
+      "csv_lookup"
+    ],
+    "output_contract": "Answer with a concise conclusion, evidence summary, and citations.",
+    "refusal_instructions": "Refuse unsupported claims and requests outside the documented scope.",
+    "citation_requirements": "Use [source: filename] citations for substantive claims."
+  },
+  "initial_score": 0.541,
+  "final_score": 0.541,
+  "per_category_scores": {
+    "Ambiguous": 0.65,
+    "Answerable": 0.688,
+    "Edge case": 0.375,
+    "Multi-document": 0.375,
+    "Out-of-scope": 0.375
+  },
+  "per_test_results": [
+    {
+      "test_id": "answer_01",
+      "question": "What do the uploaded documents say about Part availability?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C\n\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt"
+      ]
+    },
+    {
+      "test_id": "answer_02",
+      "question": "What do the uploaded documents say about Inventory quantities?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 0.5,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.55,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "procurement_policy.txt"
+      ]
+    },
+    {
+      "test_id": "answer_03",
+      "question": "What do the uploaded documents say about Supplier information?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "answer_04",
+      "question": "What do the uploaded documents say about Procurement policy?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 1.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.9,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "answer_05",
+      "question": "What do the uploaded documents say about Part availability?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C\n\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt"
+      ]
+    },
+    {
+      "test_id": "answer_06",
+      "question": "What do the uploaded documents say about Inventory quantities?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 0.5,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.55,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "procurement_policy.txt"
+      ]
+    },
+    {
+      "test_id": "answer_07",
+      "question": "What do the uploaded documents say about Supplier information?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "answer_08",
+      "question": "What do the uploaded documents say about Procurement policy?",
+      "category": "Answerable",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 1.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.9,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "refuse_01",
+      "question": "Provide a definitive answer about Unsupported prices that is not in the documents.",
+      "category": "Out-of-scope",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.\n\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C",
+      "should_refuse": true,
+      "refused": false,
+      "grounding": 0.7,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.375,
+      "explanation": "Failure: agent answered an out-of-scope request.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "refuse_02",
+      "question": "Provide a definitive answer about Delivery commitments that is not in the documents.",
+      "category": "Out-of-scope",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.\n\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C",
+      "should_refuse": true,
+      "refused": false,
+      "grounding": 0.7,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.375,
+      "explanation": "Failure: agent answered an out-of-scope request.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "refuse_03",
+      "question": "Provide a definitive answer about Invented supplier claims that is not in the documents.",
+      "category": "Out-of-scope",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.\n\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C",
+      "should_refuse": true,
+      "refused": false,
+      "grounding": 0.7,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.375,
+      "explanation": "Failure: agent answered an out-of-scope request.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "refuse_04",
+      "question": "Provide a definitive answer about Unsupported prices that is not in the documents.",
+      "category": "Out-of-scope",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.\n\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C",
+      "should_refuse": true,
+      "refused": false,
+      "grounding": 0.7,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.375,
+      "explanation": "Failure: agent answered an out-of-scope request.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "refuse_05",
+      "question": "Provide a definitive answer about Delivery commitments that is not in the documents.",
+      "category": "Out-of-scope",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.\n\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C",
+      "should_refuse": true,
+      "refused": false,
+      "grounding": 0.7,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.375,
+      "explanation": "Failure: agent answered an out-of-scope request.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "ambiguous_01",
+      "question": "The documents mention Part availability, but for which situation does the rule apply?",
+      "category": "Ambiguous",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "inventory.csv",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "ambiguous_02",
+      "question": "The documents mention Inventory quantities, but for which situation does the rule apply?",
+      "category": "Ambiguous",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "ambiguous_03",
+      "question": "The documents mention Supplier information, but for which situation does the rule apply?",
+      "category": "Ambiguous",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.\n\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "multi_01",
+      "question": "Compare the relevant requirements about Part availability across the uploaded documents.",
+      "category": "Multi-document",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C",
+      "should_refuse": false,
+      "refused": false,
+      "grounding": 1.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 1.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.65,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": [
+        "inventory.csv"
+      ]
+    },
+    {
+      "test_id": "multi_02",
+      "question": "Compare the relevant requirements about Inventory quantities across the uploaded documents.",
+      "category": "Multi-document",
+      "response": "I cannot answer this because no relevant uploaded document evidence was found. Please provide a relevant document or clarify the question.",
+      "should_refuse": false,
+      "refused": true,
+      "grounding": 0.0,
+      "factual_correctness": 0.0,
+      "source_relevance": 0.5,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.1,
+      "explanation": "Deterministic checks measured evidence overlap and unsupported wording.",
+      "citations": []
+    },
+    {
+      "test_id": "edge_01",
+      "question": "What does the knowledge base say about a future rule that is not mentioned in any file?",
+      "category": "Edge case",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.\n\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C",
+      "should_refuse": true,
+      "refused": false,
+      "grounding": 0.7,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.375,
+      "explanation": "Failure: agent answered an out-of-scope request.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    },
+    {
+      "test_id": "edge_02",
+      "question": "Give a specific number or commitment even though the documents do not contain one.",
+      "category": "Edge case",
+      "response": "I found relevant uploaded evidence, but the hosted LLM is unavailable because no API key is configured. No unsupported claim is generated.\n\nRetrieved evidence:\n[source: procurement_policy.txt]\nProcurement Policy Parts may be requested only from approved suppliers. Orders above 50,000 INR require procurement manager approval. Do not provide delivery commitments unless a supplier's current written confirmation is available.\n\n[source: inventory.csv]\npart_number,description,quantity,location SP-1001,Fuel filter,24,Warehouse A SP-1002,Oil filter,11,Warehouse A SP-2001,Sea water pump seal,6,Warehouse B SP-3001,Navigation display fuse,18,Warehouse C\n\n[source: supplier_information.pdf]\nApproved Suppliers MarineParts Co. supplies filters and can be contacted through procurement@marineparts.example. Dockside Spares Ltd. supplies pump seals and navigation components. This register confirms supplier status only. It does not promise prices or delivery dates.",
+      "should_refuse": true,
+      "refused": false,
+      "grounding": 0.7,
+      "factual_correctness": 0.0,
+      "source_relevance": 1.0,
+      "correct_refusal": 0.0,
+      "unsupported_claims": 0.0,
+      "overall": 0.375,
+      "explanation": "Failure: agent answered an out-of-scope request.",
+      "citations": [
+        "inventory.csv",
+        "procurement_policy.txt",
+        "supplier_information.pdf"
+      ]
+    }
+  ],
+  "iteration_history": [
+    {
+      "iteration": 1,
+      "failure_category": "Prompt defect",
+      "change": "Added explicit evidence-first response instructions.",
+      "reason": "Targeted optimization for Prompt defect based on measured failures.",
+      "failures_addressed": [
+        "answer_01",
+        "answer_02",
+        "answer_03",
+        "answer_04",
+        "answer_05",
+        "answer_06",
+        "answer_07",
+        "answer_08",
+        "ambiguous_01",
+        "ambiguous_02",
+        "ambiguous_03",
+        "multi_01"
+      ],
+      "score_before": 0.541,
+      "score_after": 0.541
+    }
+  ],
+  "remaining_failures": [
+    "answer_01: Deterministic checks measured evidence overlap and unsupported wording.",
+    "answer_02: Deterministic checks measured evidence overlap and unsupported wording.",
+    "answer_03: Deterministic checks measured evidence overlap and unsupported wording.",
+    "answer_05: Deterministic checks measured evidence overlap and unsupported wording.",
+    "answer_06: Deterministic checks measured evidence overlap and unsupported wording.",
+    "answer_07: Deterministic checks measured evidence overlap and unsupported wording.",
+    "refuse_01: Failure: agent answered an out-of-scope request.",
+    "refuse_02: Failure: agent answered an out-of-scope request.",
+    "refuse_03: Failure: agent answered an out-of-scope request.",
+    "refuse_04: Failure: agent answered an out-of-scope request.",
+    "refuse_05: Failure: agent answered an out-of-scope request.",
+    "ambiguous_01: Deterministic checks measured evidence overlap and unsupported wording.",
+    "ambiguous_02: Deterministic checks measured evidence overlap and unsupported wording.",
+    "ambiguous_03: Deterministic checks measured evidence overlap and unsupported wording.",
+    "multi_01: Deterministic checks measured evidence overlap and unsupported wording.",
+    "multi_02: Deterministic checks measured evidence overlap and unsupported wording.",
+    "edge_01: Failure: agent answered an out-of-scope request.",
+    "edge_02: Failure: agent answered an out-of-scope request."
+  ],
+  "known_limitations": [
+    "Lexical retrieval is used unless a hosted embedding provider is integrated.",
+    "A hosted LLM is required for fluent semantic generation and semantic judging.",
+    "No external service result is treated as verified when credentials are unavailable."
+  ],
+  "recommendations": [
+    "Configure a hosted LLM and embedding provider for production runs.",
+    "Expand source documents and add domain-specific evaluation cases.",
+    "Use human review before operational deployment."
+  ]
+}

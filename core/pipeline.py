@@ -1,7 +1,7 @@
 import json
 import uuid
 from pathlib import Path
-from typing import Any
+from typing import Any, Callable
 
 from agents.chat import GenericChatRunner
 from agents.generator import AgentGenerator
@@ -19,13 +19,21 @@ from tools.registry import tool_registry
 
 class ForgeAIPipeline:
     def __init__(self, llm=None, data_dir: str = "data") -> None:
-        self.intake = IntakeInterviewer(llm)
+        chat_runner = GenericChatRunner(llm)
+        local_ollama = chat_runner.llm.base_url.startswith(
+            ("http://localhost:11434", "http://127.0.0.1:11434")
+        )
+        self.intake = IntakeInterviewer(chat_runner.llm)
         self.groundability = GroundabilityGuard()
         self.generator = AgentGenerator(tool_registry)
         self.evaluation_generator = EvaluationGenerator()
         self.judge = AutomatedJudge()
-        self.optimizer = CriticOptimizer()
-        self.chat_runner = GenericChatRunner(llm)
+        # Local Ollama is intended for interactive demos. A full second
+        # evaluation pass doubles CPU/GPU work and can delay the first result.
+        # Preserve all 20 test cases and the three-iteration limit for hosted
+        # providers; local runs stop after the initial measured evaluation.
+        self.optimizer = CriticOptimizer(max_iterations=0 if local_ollama else 3)
+        self.chat_runner = chat_runner
         self.store = RunStore()
         self.data_dir = Path(data_dir)
         self.data_dir.mkdir(parents=True, exist_ok=True)
@@ -34,6 +42,7 @@ class ForgeAIPipeline:
         self,
         brief: str,
         uploaded_documents: list[dict[str, str]],
+        progress_callback: Callable[[str, int, int], None] | None = None,
     ) -> dict[str, Any]:
         run_id = str(uuid.uuid4())
 
@@ -72,9 +81,20 @@ class ForgeAIPipeline:
             uploaded_documents,
         )
 
+        evaluation_pass = 0
+
         def evaluate(candidate: AgentDefinition):
+            nonlocal evaluation_pass
+            evaluation_pass += 1
+            pass_name = (
+                "Initial evaluation"
+                if evaluation_pass == 1
+                else f"Optimization evaluation {evaluation_pass - 1}"
+            )
             results = []
-            for case in cases:
+            for case_index, case in enumerate(cases, start=1):
+                if progress_callback:
+                    progress_callback(pass_name, case_index - 1, len(cases))
                 answer, retrieved = self.chat_runner.chat(
                     candidate,
                     index,
@@ -83,6 +103,8 @@ class ForgeAIPipeline:
                 results.append(
                     self.judge.judge(case, answer, retrieved)
                 )
+                if progress_callback:
+                    progress_callback(pass_name, case_index, len(cases))
             return results
 
         initial_results = evaluate(agent)

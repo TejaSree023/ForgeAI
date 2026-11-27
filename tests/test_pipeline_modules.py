@@ -9,6 +9,44 @@ from optimization.loop import CriticOptimizer
 from tools.registry import tool_registry
 
 
+def test_pipeline_disables_extra_local_ollama_optimization_pass(monkeypatch, tmp_path):
+    class Store:
+        pass
+
+    monkeypatch.setattr("core.pipeline.RunStore", Store)
+    from core.pipeline import ForgeAIPipeline
+
+    local_client = LLMClient()
+    local_client.base_url = "http://localhost:11434/v1"
+    pipeline = ForgeAIPipeline(local_client, str(tmp_path))
+    assert pipeline.optimizer.max_iterations == 0
+
+
+def test_local_ollama_requests_disable_thinking_and_limit_output(monkeypatch):
+    client = LLMClient()
+    client.api_key = "ollama"
+    client.base_url = "http://localhost:11434/v1"
+    client.model = "llama3.2:3b"
+    captured = {}
+
+    class Response:
+        def raise_for_status(self):
+            pass
+
+        @staticmethod
+        def json():
+            return {"choices": [{"message": {"content": "OK"}}]}
+
+    def fake_post(url, headers, json, timeout):
+        captured.update(json)
+        return Response()
+
+    monkeypatch.setattr("core.llm.httpx.post", fake_post)
+    assert client.generate("system", "user", max_tokens=160) == "OK"
+    assert captured["max_tokens"] == 160
+    assert captured["think"] is False
+
+
 def test_requirements_generation():
     requirements = IntakeInterviewer(LLMClient()).generate(
         "Build an HR assistant for leave and attendance policies.",

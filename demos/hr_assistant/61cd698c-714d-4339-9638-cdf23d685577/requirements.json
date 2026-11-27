@@ -1,0 +1,28 @@
+{
+  "project_name": "HR Policy Assistant",
+  "problem_statement": "Build an HR policy assistant for employees and HR staff that answers leave, attendance, holidays, and employee benefits questions using only the uploaded policies.",
+  "target_audience": "Employees and HR staff",
+  "scope": [
+    "Leave",
+    "Attendance",
+    "Holidays",
+    "Employee benefits"
+  ],
+  "must_answer_topics": [
+    "Leave",
+    "Attendance",
+    "Holidays",
+    "Employee benefits"
+  ],
+  "must_refuse_topics": [
+    "Payroll calculations",
+    "Legal advice",
+    "Individual disciplinary decisions"
+  ],
+  "tone": "professional",
+  "required_tools": [],
+  "unsupported_requirements": [],
+  "assumptions": [
+    "Generated using deterministic fallback; external LLM refinement unavailable."
+  ]
+}
